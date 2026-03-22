@@ -1,0 +1,600 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* ActuallySellApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* ActuallySellApp.swift */; };
+		A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* ContentView.swift */; };
+		A10000000000000000000003 /* AppCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* AppCommands.swift */; };
+		A10000000000000000000004 /* NavigationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* NavigationRouter.swift */; };
+		A10000000000000000000005 /* SidebarSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* SidebarSection.swift */; };
+		A10000000000000000000006 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* SidebarView.swift */; };
+		A10000000000000000000007 /* ContactsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* ContactsViewModel.swift */; };
+		A10000000000000000000008 /* ContactListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* ContactListView.swift */; };
+		A10000000000000000000009 /* ContactDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* ContactDetailView.swift */; };
+		A1000000000000000000000A /* ContactFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000A /* ContactFormView.swift */; };
+		A1000000000000000000000B /* CompaniesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000B /* CompaniesViewModel.swift */; };
+		A1000000000000000000000C /* CompanyListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000C /* CompanyListView.swift */; };
+		A1000000000000000000000D /* CompanyDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000D /* CompanyDetailView.swift */; };
+		A1000000000000000000000E /* CompanyFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000E /* CompanyFormView.swift */; };
+		A1000000000000000000000F /* DealsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000F /* DealsViewModel.swift */; };
+		A10000000000000000000010 /* PipelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000010 /* PipelineView.swift */; };
+		A10000000000000000000011 /* PipelineColumnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000011 /* PipelineColumnView.swift */; };
+		A10000000000000000000012 /* DealCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000012 /* DealCardView.swift */; };
+		A10000000000000000000013 /* DealListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000013 /* DealListView.swift */; };
+		A10000000000000000000014 /* DealDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000014 /* DealDetailView.swift */; };
+		A10000000000000000000015 /* DealFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000015 /* DealFormView.swift */; };
+		A10000000000000000000016 /* TasksViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000016 /* TasksViewModel.swift */; };
+		A10000000000000000000017 /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000017 /* TaskListView.swift */; };
+		A10000000000000000000018 /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000018 /* TaskDetailView.swift */; };
+		A10000000000000000000019 /* TaskFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000019 /* TaskFormView.swift */; };
+		A1000000000000000000001A /* NotesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001A /* NotesViewModel.swift */; };
+		A1000000000000000000001B /* NoteListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001B /* NoteListView.swift */; };
+		A1000000000000000000001C /* NoteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001C /* NoteEditorView.swift */; };
+		A1000000000000000000001D /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001D /* DashboardViewModel.swift */; };
+		A1000000000000000000001E /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001E /* DashboardView.swift */; };
+		A1000000000000000000001F /* MetricCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001F /* MetricCardView.swift */; };
+		A10000000000000000000020 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000020 /* SettingsView.swift */; };
+		A10000000000000000000021 /* PipelineSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000021 /* PipelineSettingsView.swift */; };
+		A10000000000000000000022 /* ActivityTimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000022 /* ActivityTimelineView.swift */; };
+		A10000000000000000000023 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000023 /* EmptyStateView.swift */; };
+		A10000000000000000000024 /* TagView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000024 /* TagView.swift */; };
+		A10000000000000000000025 /* DateFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000025 /* DateFormatters.swift */; };
+		A10000000000000000000026 /* CurrencyFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000026 /* CurrencyFormatter.swift */; };
+		A10000000000000000000050 /* ActuallySellData in Frameworks */ = {isa = PBXBuildFile; productRef = E10000000000000000000001 /* ActuallySellData */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* ActuallySellApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActuallySellApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* AppCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCommands.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* NavigationRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationRouter.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* SidebarSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarSection.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		B10000000000000000000007 /* ContactsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsViewModel.swift; sourceTree = "<group>"; };
+		B10000000000000000000008 /* ContactListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactListView.swift; sourceTree = "<group>"; };
+		B10000000000000000000009 /* ContactDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactDetailView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000A /* ContactFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactFormView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000B /* CompaniesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompaniesViewModel.swift; sourceTree = "<group>"; };
+		B1000000000000000000000C /* CompanyListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanyListView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000D /* CompanyDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanyDetailView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000E /* CompanyFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanyFormView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000F /* DealsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealsViewModel.swift; sourceTree = "<group>"; };
+		B10000000000000000000010 /* PipelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipelineView.swift; sourceTree = "<group>"; };
+		B10000000000000000000011 /* PipelineColumnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipelineColumnView.swift; sourceTree = "<group>"; };
+		B10000000000000000000012 /* DealCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealCardView.swift; sourceTree = "<group>"; };
+		B10000000000000000000013 /* DealListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealListView.swift; sourceTree = "<group>"; };
+		B10000000000000000000014 /* DealDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealDetailView.swift; sourceTree = "<group>"; };
+		B10000000000000000000015 /* DealFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealFormView.swift; sourceTree = "<group>"; };
+		B10000000000000000000016 /* TasksViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksViewModel.swift; sourceTree = "<group>"; };
+		B10000000000000000000017 /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
+		B10000000000000000000018 /* TaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailView.swift; sourceTree = "<group>"; };
+		B10000000000000000000019 /* TaskFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFormView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001A /* NotesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesViewModel.swift; sourceTree = "<group>"; };
+		B1000000000000000000001B /* NoteListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteListView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001C /* NoteEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteEditorView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001D /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		B1000000000000000000001E /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001F /* MetricCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricCardView.swift; sourceTree = "<group>"; };
+		B10000000000000000000020 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B10000000000000000000021 /* PipelineSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipelineSettingsView.swift; sourceTree = "<group>"; };
+		B10000000000000000000022 /* ActivityTimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityTimelineView.swift; sourceTree = "<group>"; };
+		B10000000000000000000023 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		B10000000000000000000024 /* TagView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagView.swift; sourceTree = "<group>"; };
+		B10000000000000000000025 /* DateFormatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatters.swift; sourceTree = "<group>"; };
+		B10000000000000000000026 /* CurrencyFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyFormatter.swift; sourceTree = "<group>"; };
+		B10000000000000000000027 /* ActuallySell.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ActuallySell.entitlements; sourceTree = "<group>"; };
+		C10000000000000000000001 /* ActuallySell.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ActuallySell.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C10000000000000000000002 /* ActuallySellData */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = ActuallySellData; path = ActuallySellData; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000050 /* ActuallySellData in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F10000000000000000000001 /* = Begin group root */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000002 /* ActuallySell */,
+				C10000000000000000000002 /* ActuallySellData */,
+				F10000000000000000000099 /* Products */,
+				F100000000000000000000A0 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		F10000000000000000000099 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000001 /* ActuallySell.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F100000000000000000000A0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000002 /* ActuallySell */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* ActuallySellApp.swift */,
+				B10000000000000000000002 /* ContentView.swift */,
+				B10000000000000000000027 /* ActuallySell.entitlements */,
+				F10000000000000000000003 /* Commands */,
+				F10000000000000000000004 /* Navigation */,
+				F10000000000000000000005 /* Features */,
+				F10000000000000000000012 /* SharedViews */,
+				F10000000000000000000013 /* Utilities */,
+			);
+			path = ActuallySell;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000003 /* Commands */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000003 /* AppCommands.swift */,
+			);
+			path = Commands;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000004 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000004 /* NavigationRouter.swift */,
+				B10000000000000000000005 /* SidebarSection.swift */,
+				B10000000000000000000006 /* SidebarView.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000005 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000006 /* Contacts */,
+				F10000000000000000000007 /* Companies */,
+				F10000000000000000000008 /* Deals */,
+				F10000000000000000000009 /* Tasks */,
+				F1000000000000000000000A /* Notes */,
+				F1000000000000000000000B /* Dashboard */,
+				F1000000000000000000000C /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000006 /* Contacts */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000007 /* ContactsViewModel.swift */,
+				B10000000000000000000008 /* ContactListView.swift */,
+				B10000000000000000000009 /* ContactDetailView.swift */,
+				B1000000000000000000000A /* ContactFormView.swift */,
+			);
+			path = Contacts;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000007 /* Companies */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000B /* CompaniesViewModel.swift */,
+				B1000000000000000000000C /* CompanyListView.swift */,
+				B1000000000000000000000D /* CompanyDetailView.swift */,
+				B1000000000000000000000E /* CompanyFormView.swift */,
+			);
+			path = Companies;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000008 /* Deals */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000F /* DealsViewModel.swift */,
+				B10000000000000000000010 /* PipelineView.swift */,
+				B10000000000000000000011 /* PipelineColumnView.swift */,
+				B10000000000000000000012 /* DealCardView.swift */,
+				B10000000000000000000013 /* DealListView.swift */,
+				B10000000000000000000014 /* DealDetailView.swift */,
+				B10000000000000000000015 /* DealFormView.swift */,
+			);
+			path = Deals;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000009 /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000016 /* TasksViewModel.swift */,
+				B10000000000000000000017 /* TaskListView.swift */,
+				B10000000000000000000018 /* TaskDetailView.swift */,
+				B10000000000000000000019 /* TaskFormView.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+		F1000000000000000000000A /* Notes */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000001A /* NotesViewModel.swift */,
+				B1000000000000000000001B /* NoteListView.swift */,
+				B1000000000000000000001C /* NoteEditorView.swift */,
+			);
+			path = Notes;
+			sourceTree = "<group>";
+		};
+		F1000000000000000000000B /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000001D /* DashboardViewModel.swift */,
+				B1000000000000000000001E /* DashboardView.swift */,
+				B1000000000000000000001F /* MetricCardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		F1000000000000000000000C /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000020 /* SettingsView.swift */,
+				B10000000000000000000021 /* PipelineSettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000012 /* SharedViews */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000022 /* ActivityTimelineView.swift */,
+				B10000000000000000000023 /* EmptyStateView.swift */,
+				B10000000000000000000024 /* TagView.swift */,
+			);
+			path = SharedViews;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000013 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000025 /* DateFormatters.swift */,
+				B10000000000000000000026 /* CurrencyFormatter.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0000000000000000000001 /* ActuallySell */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC0000000000000000000003 /* Build configuration list for PBXNativeTarget "ActuallySell" */;
+			buildPhases = (
+				DD0000000000000000000001 /* Sources */,
+				D10000000000000000000001 /* Frameworks */,
+				DD0000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ActuallySell;
+			packageProductDependencies = (
+				E10000000000000000000001 /* ActuallySellData */,
+			);
+			productName = ActuallySell;
+			productReference = C10000000000000000000001 /* ActuallySell.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BB0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA0000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = CC0000000000000000000001 /* Build configuration list for PBXProject "ActuallySell" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F10000000000000000000001 /* = Begin group root */;
+			packageReferences = (
+				E10000000000000000000002 /* XCLocalSwiftPackageReference "ActuallySellData" */,
+			);
+			productRefGroup = F10000000000000000000099 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000001 /* ActuallySell */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DD0000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DD0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* ActuallySellApp.swift in Sources */,
+				A10000000000000000000002 /* ContentView.swift in Sources */,
+				A10000000000000000000003 /* AppCommands.swift in Sources */,
+				A10000000000000000000004 /* NavigationRouter.swift in Sources */,
+				A10000000000000000000005 /* SidebarSection.swift in Sources */,
+				A10000000000000000000006 /* SidebarView.swift in Sources */,
+				A10000000000000000000007 /* ContactsViewModel.swift in Sources */,
+				A10000000000000000000008 /* ContactListView.swift in Sources */,
+				A10000000000000000000009 /* ContactDetailView.swift in Sources */,
+				A1000000000000000000000A /* ContactFormView.swift in Sources */,
+				A1000000000000000000000B /* CompaniesViewModel.swift in Sources */,
+				A1000000000000000000000C /* CompanyListView.swift in Sources */,
+				A1000000000000000000000D /* CompanyDetailView.swift in Sources */,
+				A1000000000000000000000E /* CompanyFormView.swift in Sources */,
+				A1000000000000000000000F /* DealsViewModel.swift in Sources */,
+				A10000000000000000000010 /* PipelineView.swift in Sources */,
+				A10000000000000000000011 /* PipelineColumnView.swift in Sources */,
+				A10000000000000000000012 /* DealCardView.swift in Sources */,
+				A10000000000000000000013 /* DealListView.swift in Sources */,
+				A10000000000000000000014 /* DealDetailView.swift in Sources */,
+				A10000000000000000000015 /* DealFormView.swift in Sources */,
+				A10000000000000000000016 /* TasksViewModel.swift in Sources */,
+				A10000000000000000000017 /* TaskListView.swift in Sources */,
+				A10000000000000000000018 /* TaskDetailView.swift in Sources */,
+				A10000000000000000000019 /* TaskFormView.swift in Sources */,
+				A1000000000000000000001A /* NotesViewModel.swift in Sources */,
+				A1000000000000000000001B /* NoteListView.swift in Sources */,
+				A1000000000000000000001C /* NoteEditorView.swift in Sources */,
+				A1000000000000000000001D /* DashboardViewModel.swift in Sources */,
+				A1000000000000000000001E /* DashboardView.swift in Sources */,
+				A1000000000000000000001F /* MetricCardView.swift in Sources */,
+				A10000000000000000000020 /* SettingsView.swift in Sources */,
+				A10000000000000000000021 /* PipelineSettingsView.swift in Sources */,
+				A10000000000000000000022 /* ActivityTimelineView.swift in Sources */,
+				A10000000000000000000023 /* EmptyStateView.swift in Sources */,
+				A10000000000000000000024 /* TagView.swift in Sources */,
+				A10000000000000000000025 /* DateFormatters.swift in Sources */,
+				A10000000000000000000026 /* CurrencyFormatter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		EE0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EE0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		EE0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ActuallySell/ActuallySell.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.actuallysell.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EE0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ActuallySell/ActuallySell.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.actuallysell.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CC0000000000000000000001 /* Build configuration list for PBXProject "ActuallySell" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE0000000000000000000001 /* Debug */,
+				EE0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC0000000000000000000003 /* Build configuration list for PBXNativeTarget "ActuallySell" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE0000000000000000000003 /* Debug */,
+				EE0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		E10000000000000000000002 /* XCLocalSwiftPackageReference "ActuallySellData" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ActuallySellData;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E10000000000000000000001 /* ActuallySellData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ActuallySellData;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = BB0000000000000000000001 /* Project object */;
+}
